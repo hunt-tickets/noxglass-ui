@@ -1,0 +1,262 @@
+{
+  "components": [
+    {
+      "name": "SpotlightCard",
+      "category": "creative",
+      "file": "src/components/creative/spotlight-card.tsx",
+      "description": "Interactive card with mouse-following spotlight effect",
+      "props": [
+        {
+          "name": "children",
+          "type": "React.ReactNode",
+          "required": true,
+          "description": "Content to render inside the card"
+        },
+        {
+          "name": "className",
+          "type": "string",
+          "required": false,
+          "description": "Additional CSS classes"
+        },
+        {
+          "name": "size",
+          "type": "'sm' | 'md' | 'lg'",
+          "required": false,
+          "default": "md",
+          "description": "Predefined size variants"
+        },
+        {
+          "name": "customSize",
+          "type": "boolean",
+          "required": false,
+          "default": false,
+          "description": "Allow custom sizing via className"
+        },
+        {
+          "name": "glowColor",
+          "type": "'blue' | 'purple' | 'green' | 'red' | 'orange' | 'yellow' | 'pink'",
+          "required": false,
+          "default": "blue",
+          "description": "Color of the spotlight glow effect"
+        }
+      ],
+      "variants": ["size", "glowColor"],
+      "dependencies": ["@radix-ui/react-slot", "class-variance-authority"],
+      "lastUpdated": "2024-08-30",
+      "source": "hunt-tickets-web"
+    },
+    {
+      "name": "LiquidGlassButton",
+      "category": "creative",
+      "file": "src/components/creative/liquid-glass-button.tsx",
+      "description": "Button with liquid glass effects using SVG filters",
+      "props": [
+        {
+          "name": "children",
+          "type": "React.ReactNode",
+          "required": true,
+          "description": "Button content"
+        },
+        {
+          "name": "variant",
+          "type": "'default' | 'destructive' | 'outline' | 'secondary' | 'ghost' | 'link'",
+          "required": false,
+          "default": "default",
+          "description": "Button style variant"
+        },
+        {
+          "name": "size",
+          "type": "'default' | 'sm' | 'lg' | 'xl' | 'xxl' | 'icon'",
+          "required": false,
+          "default": "xxl",
+          "description": "Button size"
+        },
+        {
+          "name": "asChild",
+          "type": "boolean",
+          "required": false,
+          "default": false,
+          "description": "Render as child element"
+        }
+      ],
+      "variants": ["variant", "size"],
+      "dependencies": ["@radix-ui/react-slot", "class-variance-authority"],
+      "specialFeatures": ["SVG filters", "Liquid glass effect", "Turbulence noise"],
+      "lastUpdated": "2024-08-30",
+      "source": "hunt-tickets-web"
+    },
+    {
+      "name": "RainbowButton",
+      "category": "creative", 
+      "file": "src/components/creative/rainbow-button.tsx",
+      "description": "Button with animated rainbow gradient effects",
+      "props": [
+        {
+          "name": "variant",
+          "type": "'default' | 'dark'",
+          "required": false,
+          "default": "default",
+          "description": "Text color variant"
+        },
+        {
+          "name": "size",
+          "type": "'sm' | 'default' | 'lg' | 'xl'",
+          "required": false,
+          "default": "default",
+          "description": "Button size"
+        },
+        {
+          "name": "speed",
+          "type": "'slow' | 'default' | 'fast'",
+          "required": false,
+          "default": "default",
+          "description": "Animation speed"
+        }
+      ],
+      "variants": ["RainbowButton", "DiscreteRainbowButton", "PulsingRainbowButton"],
+      "dependencies": ["@radix-ui/react-slot", "class-variance-authority"],
+      "specialFeatures": ["CSS animations", "Gradient backgrounds", "Multiple variants"],
+      "lastUpdated": "2024-08-30",
+      "source": "hunt-tickets-web"
+    },
+    {
+      "name": "MetalButton",
+      "category": "creative",
+      "file": "src/components/creative/metal-button.tsx", 
+      "description": "Skeuomorphic metal-style button with realistic shadows and interactions",
+      "props": [
+        {
+          "name": "variant",
+          "type": "'default' | 'primary' | 'success' | 'error' | 'gold' | 'bronze'",
+          "required": false,
+          "default": "default",
+          "description": "Metal color variant"
+        },
+        {
+          "name": "children",
+          "type": "React.ReactNode",
+          "required": false,
+          "description": "Button content"
+        }
+      ],
+      "variants": ["colorVariants"],
+      "specialFeatures": ["Skeuomorphic design", "Press animations", "Realistic shadows", "Touch device detection"],
+      "lastUpdated": "2024-08-30",
+      "source": "hunt-tickets-web"
+    },
+    {
+      "name": "GridMotion", 
+      "category": "creative",
+      "file": "src/components/creative/grid-motion.tsx",
+      "description": "Interactive grid with GSAP-powered mouse-following parallax effects",
+      "props": [
+        {
+          "name": "centerContent",
+          "type": "ReactNode",
+          "required": false,
+          "description": "Content to display in center overlay"
+        },
+        {
+          "name": "images",
+          "type": "string[]",
+          "required": false,
+          "description": "Array of image URLs for grid items"
+        },
+        {
+          "name": "texts",
+          "type": "ReactNode[]",
+          "required": false,
+          "description": "Array of text/component content"
+        },
+        {
+          "name": "rows",
+          "type": "number",
+          "required": false,
+          "default": 4,
+          "description": "Number of grid rows"
+        },
+        {
+          "name": "cols", 
+          "type": "number",
+          "required": false,
+          "default": 7,
+          "description": "Number of grid columns"
+        },
+        {
+          "name": "motionIntensity",
+          "type": "number",
+          "required": false,
+          "default": 300,
+          "description": "Intensity of mouse-following effect"
+        }
+      ],
+      "variants": ["GridMotion", "HuntGridMotion"],
+      "dependencies": ["gsap"],
+      "specialFeatures": ["GSAP animations", "Mouse tracking", "Parallax effects", "Responsive grid"],
+      "lastUpdated": "2024-08-30",
+      "source": "hunt-tickets-web"
+    },
+    {
+      "name": "BorderBeam",
+      "category": "creative",
+      "file": "src/components/creative/border-beam.tsx",
+      "description": "Animated border effects with customizable colors and patterns",
+      "props": [
+        {
+          "name": "size",
+          "type": "number", 
+          "required": false,
+          "default": 200,
+          "description": "Size of the beam effect"
+        },
+        {
+          "name": "duration",
+          "type": "number",
+          "required": false,
+          "default": 15,
+          "description": "Animation duration in seconds"
+        },
+        {
+          "name": "colorFrom",
+          "type": "string",
+          "required": false,
+          "default": "#ffaa40",
+          "description": "Starting gradient color"
+        },
+        {
+          "name": "colorTo",
+          "type": "string",
+          "required": false,
+          "default": "#9c40ff",
+          "description": "Ending gradient color"
+        }
+      ],
+      "variants": ["BorderBeam", "CircularBorderBeam", "RainbowBorderBeam", "PulsingBorderBeam"],
+      "specialFeatures": ["CSS animations", "Gradient effects", "Multiple shape variants"],
+      "lastUpdated": "2024-08-30",
+      "source": "hunt-tickets-web"
+    }
+  ],
+  "designTokens": {
+    "colors": {
+      "semantic": ["surface-primary", "surface-secondary", "text-primary", "interactive-primary"],
+      "brand": ["brand-50", "brand-100", "brand-200", "brand-300", "brand-400", "brand-500"],
+      "status": ["status-error", "status-success", "status-warning", "status-info"],
+      "charts": ["chart-1", "chart-2", "chart-3", "chart-4", "chart-5"]
+    },
+    "animations": {
+      "keyframes": ["gradientShift", "rainbow", "border-beam", "floatUp", "caret-blink", "rotate"],
+      "durations": ["0.2s", "0.3s", "2s", "3s", "8s", "15s"],
+      "easings": ["ease-in-out", "cubic-bezier(0.4, 0, 0.2, 1)", "power3.out"]
+    },
+    "typography": {
+      "families": ["Source Sans 3", "Poppins", "Montserrat"],
+      "sizes": ["caption", "body", "heading-1", "heading-2", "heading-3"],
+      "weights": [300, 400, 500, 600, 700]
+    }
+  },
+  "lastUpdated": "2024-08-30T12:00:00Z",
+  "version": "1.0.0",
+  "totalComponents": 6,
+  "categories": ["creative", "ui", "business", "utilities"]
+}
